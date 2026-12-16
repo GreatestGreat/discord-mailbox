@@ -29,7 +29,8 @@
         10.95
       ],
       "tests/test_discord_event_stream.py": [
-        6.23
+        6.23,
+        3.69
       ],
       "tests/test_discord_extension_trust.py": [
         1.57
@@ -50,7 +51,8 @@
         0.04
       ],
       "tests/test_discord_log_recovery.py": [
-        3.91
+        3.91,
+        2.56
       ],
       "tests/test_discord_log_rotation.py": [
         203.13,
