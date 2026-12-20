@@ -344,7 +344,8 @@
         3.66
       ],
       "tests/test_discord_log_rotation.py": [
-        274.75
+        274.75,
+        192.49
       ],
       "tests/test_discord_log_stale_journal.py": [
         71.25
@@ -565,7 +566,8 @@
         0.73
       ],
       "tests/test_discord_send_failures.py": [
-        6.56
+        6.56,
+        11.79
       ],
       "tests/test_discord_sender_labels.py": [
         4.7
