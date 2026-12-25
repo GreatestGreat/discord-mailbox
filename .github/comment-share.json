@@ -76,27 +76,27 @@
     5831
   ],
   "tests/test_discord_event_stream.py": [
-    2962,
-    14715
+    2938,
+    16486
   ],
   "tests/test_discord_extensions.py": [
-    3652,
-    21523
+    3172,
+    20914
   ],
   "tests/test_discord_extras.py": [
-    3444,
-    17441
+    3104,
+    17551
   ],
   "tests/test_discord_move.py": [
     538,
     1934
   ],
   "tests/test_discord_usage_status.py": [
-    5193,
-    15882
+    4888,
+    16421
   ],
   "tests/test_release_version_source.py": [
-    1075,
-    2995
+    895,
+    3656
   ]
 }
